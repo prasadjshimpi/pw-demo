@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Mobile Playwright Tests" verbose="1" parallel="methods" thread-count="2">
+    <test name="Mobile Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.MobileSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.MobileDragAndDropTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSSafariTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSPreferencesTest"/>
+        </classes>
+    </test>
+</suite>

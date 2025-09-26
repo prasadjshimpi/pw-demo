@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Complete Test Suite - Selenium + Playwright" verbose="1" parallel="methods" thread-count="3">
+    
+    <!-- Selenium Tests -->
+    <test name="Selenium Web Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.HelloWorld"/>
+            <class name="com.zebrunner.carina.demo.WebSampleSingleDriver"/>
+            <class name="com.zebrunner.carina.demo.WebMultipleBrowserTest"/>
+            <class name="com.zebrunner.carina.demo.WebLocalizationSample"/>
+            <class name="com.zebrunner.carina.demo.PageOpeningStrategySampleTest"/>
+            <class name="com.zebrunner.carina.demo.ProxySampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Selenium Mobile Tests -->
+    <test name="Selenium Mobile Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.MobileSampleTest"/>
+            <class name="com.zebrunner.carina.demo.MobileDragAndDropTest"/>
+            <class name="com.zebrunner.carina.demo.IOSSafariTest"/>
+            <class name="com.zebrunner.carina.demo.IOSPreferencesTest"/>
+        </classes>
+    </test>
+    
+    <!-- API Tests (No WebDriver needed) -->
+    <test name="API Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.APISampleTest"/>
+            <class name="com.zebrunner.carina.demo.SoapSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Data Provider Tests -->
+    <test name="Data Provider Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.DataProvidersSampleTest"/>
+            <class name="com.zebrunner.carina.demo.CustomDataProvidersSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Utility Tests -->
+    <test name="Utility Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.CryptoSampleTest"/>
+            <class name="com.zebrunner.carina.demo.DBSampleTest"/>
+            <class name="com.zebrunner.carina.demo.AmazonS3Test"/>
+            <class name="com.zebrunner.carina.demo.AutoDownloadTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Tests -->
+    <test name="Playwright Web Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.PlaywrightSetupTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.WebSampleSingleDriver"/>
+            <class name="com.zebrunner.carina.demo.playwright.WebMultipleBrowserTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.WebLocalizationSample"/>
+            <class name="com.zebrunner.carina.demo.playwright.PageOpeningStrategySampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.ProxySampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Mobile Tests -->
+    <test name="Playwright Mobile Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.MobileSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.MobileDragAndDropTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSSafariTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSPreferencesTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright API Tests -->
+    <test name="Playwright API Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.APISampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.SoapSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Data Provider Tests -->
+    <test name="Playwright Data Provider Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.DataProvidersSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.CustomDataProvidersSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Utility Tests -->
+    <test name="Playwright Utility Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.HelloWorld"/>
+            <class name="com.zebrunner.carina.demo.playwright.CryptoSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.DBSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.AmazonS3Test"/>
+            <class name="com.zebrunner.carina.demo.playwright.AutoDownloadTest"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Regression Tests -->
+    <test name="Playwright Regression Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.regression.esg.DevToolsTest"/>
+        </classes>
+    </test>
+    
+</suite>

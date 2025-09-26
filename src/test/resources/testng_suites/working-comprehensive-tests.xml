@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Working Comprehensive Tests" verbose="1" parallel="methods" thread-count="3">
+    
+    <listeners>
+        <listener class-name="com.zebrunner.carina.demo.playwright.listeners.ExtentTestListener"/>
+    </listeners>
+    
+    <!-- Selenium Core Tests (No Web UI) -->
+    <test name="Selenium Core Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.HelloWorld"/>
+            <class name="com.zebrunner.carina.demo.APISampleTest"/>
+            <class name="com.zebrunner.carina.demo.SoapSampleTest"/>
+            <class name="com.zebrunner.carina.demo.AmazonS3Test"/>
+        </classes>
+    </test>
+    
+    <!-- Playwright Core Tests (No Web UI) -->
+    <test name="Playwright Core Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.HelloWorld"/>
+            <class name="com.zebrunner.carina.demo.playwright.APISampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.SoapSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.AmazonS3Test"/>
+        </classes>
+    </test>
+    
+    <!-- Data Provider Tests (Selenium) -->
+    <test name="Selenium Data Provider Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.DataProvidersSampleTest"/>
+            <class name="com.zebrunner.carina.demo.CustomDataProvidersSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Data Provider Tests (Playwright) -->
+    <test name="Playwright Data Provider Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.DataProvidersSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.CustomDataProvidersSampleTest"/>
+        </classes>
+    </test>
+    
+</suite>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Skipped Tests - Database, Mobile, and Crypto" verbose="1" parallel="methods" thread-count="3">
+    
+    <listeners>
+        <listener class-name="com.zebrunner.carina.demo.playwright.listeners.ExtentTestListener"/>
+    </listeners>
+    
+    <!-- Database Tests (Selenium) -->
+    <test name="Selenium Database Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.DBSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Database Tests (Playwright) -->
+    <test name="Playwright Database Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.DBSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Mobile Tests (Selenium) -->
+    <test name="Selenium Mobile Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.MobileSampleTest"/>
+            <class name="com.zebrunner.carina.demo.MobileDragAndDropTest"/>
+            <class name="com.zebrunner.carina.demo.IOSSafariTest"/>
+            <class name="com.zebrunner.carina.demo.IOSPreferencesTest"/>
+        </classes>
+    </test>
+    
+    <!-- Mobile Tests (Playwright) -->
+    <test name="Playwright Mobile Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.MobileSampleTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.MobileDragAndDropTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSSafariTest"/>
+            <class name="com.zebrunner.carina.demo.playwright.IOSPreferencesTest"/>
+        </classes>
+    </test>
+    
+    <!-- Crypto Tests (Selenium) -->
+    <test name="Selenium Crypto Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.CryptoSampleTest"/>
+        </classes>
+    </test>
+    
+    <!-- Crypto Tests (Playwright) -->
+    <test name="Playwright Crypto Tests">
+        <classes>
+            <class name="com.zebrunner.carina.demo.playwright.CryptoSampleTest"/>
+        </classes>
+    </test>
+    
+</suite>

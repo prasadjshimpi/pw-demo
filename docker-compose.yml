@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  playwright-tests:
+    build: .
+    container_name: carina-playwright-tests
+    environment:
+      - HEADLESS=true
+      - BROWSER=chrome
+      - THREAD_COUNT=2
+    volumes:
+      - ./reports:/app/reports
+      - ./target:/app/target
+    networks:
+      - test-network
+
+  report-server:
+    image: nginx:alpine
+    container_name: carina-report-server
+    ports:
+      - "8080:80"
+    volumes:
+      - ./reports:/usr/share/nginx/html
+    networks:
+      - test-network
+    depends_on:
+      - playwright-tests
+
+networks:
+  test-network:
+    driver: bridge
